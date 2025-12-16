@@ -1,0 +1,117 @@
+html {
+    height: 100%;
+}
+
+body {
+    min-height: 100%; 
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex-grow: 1;
+}
+
+/*Menú navegacion - Estilos*/
+.navbar{
+    background-color: rgb(144, 80, 144) !important;
+}
+.navbar-toggler{
+    border-color: whitesmoke !important;
+}
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: white !important;
+}
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+    background-color: rgb(118, 49, 118) !important;
+    font-weight: bold;
+}
+.dropdown .dropdown-item.active,
+.dropdown .dropdown-item:hover {
+    background-color:  rgb(144, 80, 144) !important;
+    font-weight: bold; 
+    color: white;
+}
+/*Carrusel de imagenes - Estilos*/
+.carousel-item img{ 
+    width: 100%;
+    height: 40vh;
+    object-fit: cover;
+}
+/*ESTILO PARA EL TITULO*/
+.titulo-morado {
+    color: #7a1db3;
+    font-weight: bold; 
+    margin-top: 30px; 
+}
+/*ESTILOS COLUMNAS*/
+p {
+    text-align: justify;
+}
+
+/*ESTILOS PARA EL FOOTER*/
+footer {
+     background-color: rgb(144, 80, 144);
+     font-size: 30px;
+     color: white;
+}
+footer a:hover{
+    color: #dbb4f3 !important;
+}
+footer a{
+    color: white !important;
+}
+/*Estilos para tablas*/
+.nav-pills .nav-link.active {
+    background-color: #a34dd8 !important;
+    color: white !important; 
+}
+.nav-pills .nav-link {
+    color: #6f42c1 !important;
+}
+.nav-pills .nav-link:hover {
+    background-color: #a34dd8 !important;
+    color: white !important; 
+}
+.btn-primary {
+    color: white !important;
+    background-color: #a34dd8 !important; 
+    border-color: #a34dd8 !important;
+}
+
+.btn-primary:hover {
+    background-color: #6f42c1 !important; 
+    border-color: #6f42c1 !important;
+}
+.accordion-button:not(.collapsed) {
+    background-color: #e0d0f7 !important; 
+    color: #4a148c; 
+    box-shadow: none; 
+}
+.nav-tabs .nav-link.active {
+    
+    border-color: #8a2be2 #8a2be2 white !important; 
+    color: #8a2be2 !important; 
+    background-color: white !important;
+    font-weight: bold;
+}
+.nav-tabs .nav-link{
+    color: #4a148c !important
+}
+/*IMAGEN*/
+.card-img-top{
+    height: 250px;
+    object-fit: cover;
+}
+.imagen-fija-container {
+    height: 250px; 
+    overflow: hidden; 
+}
+
+.imagen-fija {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}

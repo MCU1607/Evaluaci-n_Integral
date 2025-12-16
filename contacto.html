@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluacion integral</title>
+    <link rel="icon" href="Imagenes/cafe.ico" type="image/ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <!--MENU NAVEGACION-->
+    <nav class="navbar navbar-expand-md navbar-dark  bg-light">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">ÑM</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="tienda.html">Tienda</a>
+            </li>
+             <li class="nav-item">
+            <a class="nav-link active" href="contacto.html">Contacto</a>
+            </li>
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+               Más
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
+                <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+            </ul>
+            </li>
+        </ul>
+
+        </div>
+    </div>
+    </nav>
+    <!--CUERPO-->
+    <main>
+        <div class="container my-5">
+            <div class="row">
+                <!--COLUMNA IZQUIERDA-->
+                <div class="col-12 col-md-12 col-lg-6 my-5">
+                    <div class="card p-4 shadow-sm">
+                        <h3 class="mb-3">Formulario de Contacto</h3>
+                        <div class="alert alert-info alert-dismissible fade show morado-alerta" role="alert">
+                            <strong>¡Atención!</strong> Usa este formulario para consultas no urgentes.
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+                        <form>
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre Completo</label>
+                                <input type="text" class="form-control" id="nombre" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Correo Electrónico</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="motivo" class="form-label">Motivo de la consulta</label>
+                                <select class="form-select" id="motivo" required>
+                                    <option selected disabled value="">Selecciona un motivo</option>
+                                    <option>Pedido</option>
+                                    <option>Sugerencia</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="adjuntar" class="form-label">Adjuntar documentos (opcional)</label>
+                                <input class="form-control" type="file" id="adjuntar">
+                            </div>
+
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="politica" required>
+                                <label class="form-check-label" for="politica">Confirmo que he leído la política de privacidad</label>
+                            </div>
+
+                            <button type="button" class="btn btn-primary w-100" 
+                                    data-bs-toggle="modal" data-bs-target="#modalExitoEnvio">
+                                Enviar Mensaje
+                            </button>
+                        </form>
+                        <div class="modal fade" id="modalExitoEnvio" tabindex="-1" aria-labelledby="modalExitoEnvioLabel" aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header bg-success text-white">
+                                        <h5 class="modal-title" id="modalExitoEnvioLabel">¡Éxito!</h5>
+                                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body text-center">
+                                        <i class="bi bi-check-circle-fill fs-1 text-success mb-3"></i> 
+                                        <p>Tu mensaje ha sido recibido. Te responderemos a la brevedad. ¡Gracias por contactarnos!</p>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                                        <button type="button" class="btn btn-success">Aceptar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--COLUMNA DERECHA-->
+                <div class="col-12 col-md-12 col-lg-6 my-5">
+                    <h3 class="mb-3">Horarios de Atención</h3>
+                    <table class="table table-hover table-striped">
+                        <thead class="bg-light">
+                            <tr>
+                                <th>Día</th>
+                                <th>Horario</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Martes - Viernes</td>
+                                <td>7:00 - 22:00</td>
+                                <td class="text-success fw-bold">Abierto</td>
+                            </tr>
+                            <tr>
+                                <td>Sábado - Domingo</td>
+                                <td>7:00 - 23:00</td>
+                                <td class="text-success fw-bold">Abierto</td>
+                            </tr>
+                            <tr>
+                                <td>Lunes</td>
+                                <td>Cerrado</td>
+                                <td class="text-danger fw-bold">Cerrado</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <h3 class="mb-3">Ubicación</h3>
+                    <div class="ratio ratio-4x3">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.796406651404!2d-77.02637367086555!3d-12.126078206562266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c81c605ea5e1%3A0x17328a8b49d37914!2sISIL%20-%20Miraflores!5e0!3m2!1ses-419!2spe!4v1765854358052!5m2!1ses-419!2spe"  style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    
+                </div>
+            </div>                  
+        </div>
+
+    </main>   
+    <!--PIE DE PAGINA-->
+    <footer>
+         <div class="container-fluid p-3 text-center">
+            <div class="row">
+                <div class="col">
+                    <a href="https://www.facebook.com/" class="text-decoration-none" target="_blank">
+                        <i class="fa-brands fa-facebook" ></i>
+                    </a>
+                    <a href="https://www.instagram.com/" class="text-decoration-none" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://x.com/?logout=1760989647406" class="text-decoration-none" target="_blank">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/login?lang=es-419&redirect_url=https%3A%2F%2Fwww.tiktok.com%2Fupload%3Flang%3Des" class="text-decoration-none" target="_blank">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>

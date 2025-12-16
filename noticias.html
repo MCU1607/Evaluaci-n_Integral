@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluacion integral</title>
+    <link rel="icon" href="Imagenes/cafe.ico" type="image/ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <!--MENU NAVEGACION-->
+    <nav class="navbar navbar-expand-md navbar-dark  bg-light">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">ÑM</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="tienda.html">Tienda</a>
+            </li>
+             <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+               Más
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
+                <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                <li><a class="dropdown-item active" href="noticias.html">Noticias</a></li>
+            </ul>
+            </li>
+        </ul>
+
+        </div>
+    </div>
+    </nav>
+    <!--CUERPO-->
+    <main>
+    <div class="container my-5">
+        <h1 class="text-center display-4 fw-bold titulo-morado mb-4">Novedades</h1>
+        <div class="row">
+            <div class="col-12">
+                <h3 class="mb-3">Alertas</h3>
+
+                <ul class="nav nav-tabs" id="alertasTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="todas-tab" data-bs-toggle="tab" data-bs-target="#todas" type="button" role="tab" aria-controls="todas" aria-selected="true">
+                            Todas (3)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="exito-tab" data-bs-toggle="tab" data-bs-target="#exito" type="button" role="tab" aria-controls="exito" aria-selected="false">
+                            <i class="fa-solid fa-circle-check text-success"></i> Éxito (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="critico-tab" data-bs-toggle="tab" data-bs-target="#critico" type="button" role="tab" aria-controls="critico" aria-selected="false">
+                            <i class="fa-solid fa-triangle-exclamation text-danger"></i> Crítico (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="aviso-tab" data-bs-toggle="tab" data-bs-target="#aviso" type="button" role="tab" aria-controls="aviso" aria-selected="false">
+                            <i class="fa-solid fa-circle-info text-warning"></i> Aviso (1)
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content border border-top-0 p-3" id="alertasTabContent">
+                    
+                    <div class="tab-pane fade show active" id="todas" role="tabpanel" aria-labelledby="todas-tab">
+                        <h4 class="mb-3">Registro Completo</h4>
+                        
+                        <div class="alert alert-success" role="alert">
+                            <strong>[Éxito]</strong> Se esta realizando un evento
+                        </div>
+                        
+                        <div class="alert alert-danger" role="alert">
+                            <strong>[Crítico]</strong> Tenemos problemas con las reservas. Se está buscando una solución.
+                        </div>
+
+                        <div class="alert alert-warning" role="alert">
+                            <strong>[Aviso]</strong> Este fin de semana se hará mantemiento a la página web, no estará disponible.
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="exito" role="tabpanel" aria-labelledby="exito-tab">
+                        <div class="alert alert-success" role="alert">
+                            <strong>[Éxito]</strong> Se esta realizando un evento.
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="critico" role="tabpanel" aria-labelledby="critico-tab">
+                        <div class="alert alert-danger" role="alert">
+                            <strong>[Crítico]</strong> Tenemos problemas con las reservas. Se está buscando una solución.
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="aviso" role="tabpanel" aria-labelledby="aviso-tab">
+                        <div class="alert alert-warning" role="alert">
+                            <strong>[Aviso]</strong> Este fin de semana se hará mantemiento a la página web, no estará disponible.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</main>   
+    <!--PIE DE PAGINA-->
+    <footer>
+         <div class="container-fluid p-3 text-center">
+            <div class="row">
+                <div class="col">
+                    <a href="https://www.facebook.com/" class="text-decoration-none" target="_blank">
+                        <i class="fa-brands fa-facebook" ></i>
+                    </a>
+                    <a href="https://www.instagram.com/" class="text-decoration-none" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://x.com/?logout=1760989647406" class="text-decoration-none" target="_blank">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/login?lang=es-419&redirect_url=https%3A%2F%2Fwww.tiktok.com%2Fupload%3Flang%3Des" class="text-decoration-none" target="_blank">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
